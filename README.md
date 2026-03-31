@@ -17,7 +17,7 @@ You run a slash command, answer 3 questions (your vertical, Slack channel, sched
 
 ### Prerequisites
 - [Claude Code](https://claude.ai/code) installed
-- Snowflake MCP server connected to your Claude Code
+- Snowflake MCP server connected to your Claude Code ([setup guide](https://bitgoinc.atlassian.net/wiki/spaces/ENG/pages/4659707931/Snowflake+MCP+Setup+Guide+for+Claude+Code))
 - Slack MCP server connected to your Claude Code
 
 ### Install
