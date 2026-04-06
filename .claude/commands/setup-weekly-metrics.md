@@ -10,7 +10,7 @@ Ask the user these three questions (use AskUserQuestion tool if available, other
 2. **Which Slack channel should the update go to?** (e.g., #financing-app-leads)
 3. **What day/time?** (default: Friday 2:00 PM IST)
 
-## STEP 2: Find the right Snowflake tables
+## STEP 2: Find the right Snowflake tables\
 
 Search for tables relevant to the PM's vertical:
 
